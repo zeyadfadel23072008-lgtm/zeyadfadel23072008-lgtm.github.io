@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ziad Mohamed Fadel | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --border-color: #30363d;
+            --text-main: #c9d1d9;
+            --text-heading: #ffffff;
+            --accent: #58a6ff;
+            --accent-hover: #79c0ff;
+            --badge-bg: rgba(56, 139, 253, 0.15);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            padding: 80px 0 60px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--text-heading);
+            margin-bottom: 10px;
+        }
+        header p.subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        header p.bio {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #8b949e;
+        }
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        h2.section-title {
+            font-size: 1.75rem;
+            color: var(--text-heading);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        .card h3 {
+            color: var(--text-heading);
+            font-size: 1.35rem;
+            margin-bottom: 8px;
+        }
+        .card .meta {
+            font-size: 0.9rem;
+            color: #8b949e;
+            margin-bottom: 15px;
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        .tag {
+            background-color: var(--badge-bg);
+            color: var(--accent);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .cert-id {
+            font-family: monospace;
+            background: #0d1117;
+            padding: 4px 8px;
+            border-radius: 5px;
+            border: 1px solid var(--border-color);
+            color: #7ee787;
+            font-size: 0.85rem;
+        }
+        footer {
+            padding: 60px 0;
+            text-align: center;
+        }
+        footer h2 {
+            color: var(--text-heading);
+            margin-bottom: 15px;
+        }
+        footer p {
+            color: #8b949e;
+            margin-bottom: 25px;
+        }
+        .github-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #238636;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: background-color 0.2s;
+        }
+        .github-btn:hover {
+            background-color: #2ea043;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header>
+            <h1>Ziad Mohamed Fadel</h1>
+            <p class="subtitle">Computer Science Student | FCIT — Innovation University</p>
+            <p class="bio">
+                First-year Computer Science undergraduate passionate about software engineering, embedded hardware systems, and building practical integrations from scratch.
+            </p>
+        </header>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2 class="section-title">🚀 Featured Project</h2>
+            <div class="card">
+                <h3>MILO — AI & Hardware Desktop Robot</h3>
+                <p class="meta">Multi-Disciplinary Team Project • Hardware & Software Integration</p>
+                <p>
+                    An interactive desktop companion robot powered by <strong>ESP32-S3</strong> and AI capabilities. Features dynamic OLED facial expressions, real-time voice interaction, and PC automation tasks.
+                </p>
+                <p style="margin-top: 10px;">
+                    <strong>My Role:</strong> System Integration, End-to-End Hardware/Software Testing, and Technical Documentation.
+                </p>
+                <div class="tags">
+                    <span class="tag">ESP32-S3</span>
+                    <span class="tag">Embedded Systems</span>
+                    <span class="tag">Hardware Integration</span>
+                    <span class="tag">System Testing</span>
+                    <span class="tag">C++ / Python</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications">
+            <h2 class="section-title">📜 Certifications</h2>
+            <div class="card">
+                <h3>Computer Hardware Basics</h3>
+                <p class="meta">Cisco Networking Academy • Offered by Innovation University • Issued: 05 Dec 2026</p>
+                <p style="margin-bottom: 12px;">
+                    Verified foundational knowledge in computer architecture, internal hardware components, assembly, and system diagnostics.
+                </p>
+                <p>Credential ID: <span class="cert-id">bec198a5-379b-4ad0-942d-8c0a8080eed4</span></p>
+            </div>
+        </section>
+
+        <!-- GitHub Link at the End -->
+        <footer>
+            <h2>Explore My Code & Repositories</h2>
+            <p>Check out my ongoing coursework, C++ projects, and technical documentation on GitHub.</p>
+            <a href="https://github.com/zeyadfadel23072008-lgtm" target="_blank" class="github-btn">
+                <svg height="22" width="22" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+                </svg>
+                Visit My GitHub Profile
+            </a>
+        </footer>
+    </div>
+
+</body>
+</html>
